@@ -20,8 +20,8 @@
     "path": "./pembuat-laporan.keystore",
     "alias": "pembuat-laporan"
   },
-  "appVersionCode": 1,
-  "appVersionName": "1.0.0",
+  "appVersionCode": 3,
+  "appVersionName": "1.0.2",
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://pembuat-laporan-ai.vercel.app/manifest.webmanifest",
@@ -30,7 +30,7 @@
   "alphaDependencies": {
     "enabled": false
   },
-  "enableSiteSettingsShortcut": false,
+  "enableSiteSettingsShortcut": true,
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "orientation": "portrait",

@@ -46,7 +46,7 @@ def twaManifest = [
     // The fallback strategy for when Trusted Web Activity is not available. Possible values are
     // 'customtabs' and 'webview'.
     fallbackType: 'customtabs',
-    enableSiteSettingsShortcut: 'false',
+    enableSiteSettingsShortcut: 'true',
     orientation: 'portrait',
 ]
 
@@ -57,7 +57,7 @@ android {
         applicationId "com.pembuatlaporan.ai"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 1
+        versionCode 3
         versionName ""
 
         // The name for the application
@@ -149,7 +149,7 @@ android {
     }
     buildTypes {
         release {
-            minifyEnabled true
+            minifyEnabled false
         }
     }
     compileOptions {
@@ -205,6 +205,6 @@ repositories {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     
-        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.7.4'
+        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
     
 }
